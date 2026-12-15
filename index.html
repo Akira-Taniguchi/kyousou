@@ -95,8 +95,12 @@
   .hero-date span,.hero-place span{display:inline-block;}
   .hero-place{margin:0;font-size:17px;font-weight:500;}
   .hero-lead{font-size:16px;max-width:36em;text-align:left;margin:24px auto;line-height:1.9;}
-  .hero a{display:inline-block;background:var(--blue);padding:12px 28px;border-radius:30px;color:white;text-decoration:none;font-weight:700;}
-  .hero a:hover{text-decoration:underline;background:var(--blue-deep);}
+  .hero-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;}
+  .hero-details{color:var(--blue-deep);text-underline-offset:4px;font-weight:500;}
+  .registration-link{display:inline-block;text-align:center;background:var(--blue);padding:12px 28px;border-radius:30px;color:white;text-decoration:none;font-weight:700;}
+  .registration-link:hover{text-decoration:underline;background:var(--blue-deep);}
+  .registration-link:focus-visible{outline:3px solid var(--blue-deep);outline-offset:3px;}
+  .registration-link + small{margin-top:10px;}
   .recap{padding:19px 0;border-bottom:1px solid var(--line);font-size:14px;}
   .recap .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;}
   .recap h2{font-size:16px;margin:0;}
@@ -279,7 +283,10 @@
     <p class="hero-date"><time datetime="2027-01-09T13:30:00+09:00">2027年1月9日（土）</time> <span>13:30〜15:00</span></p>
     <p class="hero-place">貝塚市福祉センター <span>4階 多目的室</span></p>
     <p class="hero-lead">ネットで買い物をした翌日、スマホに「お荷物を持ち帰りました」と届いたら、どこで確かめますか？　再配達を装うSMSや企業の情報漏えいを例に、自分や家族の情報を守る方法を一緒に練習します。</p>
-    <a href="#apply">講座内容と参加方法を見る</a>
+    <div class="hero-actions">
+      <a class="registration-link" href="https://forms.gle/Q9NN9cyqjgqV6Wsc8" target="_blank" rel="noopener" aria-label="第三回に申し込む（Googleフォームを新しいタブで開きます）">第三回に申し込む</a>
+      <a class="hero-details" href="#apply">講座内容と参加方法を見る</a>
+    </div>
   </div>
 </div>
 
@@ -321,7 +328,10 @@
         <dt>持ち物</dt>
         <dd>特にありません。スマホをお持ちでなくても参加できます。</dd>
         <dt>お申し込み</dt>
-        <dd><strong>第三回の申込方法は、後日このページでお知らせします。</strong><small>当日、席に余裕があれば事前のお申し込みなしでもご参加いただけます。</small></dd>
+        <dd>
+          <a class="registration-link" href="https://forms.gle/Q9NN9cyqjgqV6Wsc8" target="_blank" rel="noopener" aria-label="第三回に申し込む（Googleフォームを新しいタブで開きます）">第三回に申し込む</a>
+          <small>お名前やご連絡先の入力は不要です。空席があれば当日もご参加いただけます。</small>
+        </dd>
       </dl>
     </div>
     <div class="notice">
