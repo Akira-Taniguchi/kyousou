@@ -183,7 +183,8 @@
   .card h3{margin:0 0 8px;font-size:18px;font-weight:900;color:var(--blue-deep);}
   .card p{margin:0;font-size:14px;color:var(--muted);line-height:1.8;}
 
-  .topics{margin:0 0 30px;padding-left:1.45em;line-height:1.7;}
+  #apply .session-materials{margin:16px 0 30px;}
+  .topics{margin:0;padding-left:1.45em;line-height:1.7;}
   .topics li{margin:8px 0;}
   .topics li::marker{color:var(--blue);}
   .topics-intro{margin:14px 0 8px;font-size:16px;font-weight:700;color:var(--blue-deep);}
@@ -193,7 +194,7 @@
   .archive .session-materials{margin-bottom:0;}
   .archive article+article{border-top:1px solid var(--line);padding-top:24px;margin-top:24px;}
   .archive article:first-of-type{margin-top:20px;}
-  .archive small{font-size:13px;margin-left:10px;color:var(--muted);white-space:nowrap;}
+  .session-materials small{font-size:13px;margin-left:10px;color:var(--muted);white-space:nowrap;}
 
   /* ---- 講師 ---- */
   .lecturer{
@@ -286,7 +287,7 @@
   <div class="wrap">
     <h2>第二回は終了しました</h2>
     <p>12月12日の講座にご参加いただき、ありがとうございました。</p>
-    <a href="#materials">過去の講座資料を見る</a>
+    <a href="#materials">講座資料一覧を見る</a>
   </div>
 </section>
 
@@ -299,6 +300,13 @@
       <li>顔を隠した写真でも、背景や投稿文から分かることは？</li>
       <li>ランサムウェア攻撃で会社の予約台帳が開かなくなったら、誰にどう知らせる？</li>
     </ul>
+    <div class="session-materials">
+      <a class="materials-link" href="/materials/session-3-privacy-20261211.pdf" target="_blank" rel="noopener" aria-label="第三回の講座資料を見る（PDF・22ページ、新しいタブで開きます）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+        <span>第三回の講座資料を見る（PDF）</span>
+      </a>
+      <small>全22ページ</small>
+    </div>
     <h2>参加方法・会場</h2>
     <div class="info">
       <dl>
@@ -329,7 +337,18 @@
 
 <section class="alt archive" id="materials">
   <div class="wrap">
-    <h2>過去の講座資料</h2>
+    <h2>講座資料一覧</h2>
+    <article>
+      <h3>第三回　個人情報の守り方</h3>
+      <p>2027年1月9日（土）開催予定　事前公開版</p>
+      <div class="session-materials">
+        <a class="materials-link" href="/materials/session-3-privacy-20261211.pdf" target="_blank" rel="noopener" aria-label="第三回の講座資料を見る（PDF・22ページ、新しいタブで開きます）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+          <span>第三回の講座資料を見る（PDF）</span>
+        </a>
+        <small>全22ページ</small>
+      </div>
+    </article>
     <article>
       <h3>第二回　ステーブルコインとこれからの決済</h3>
       <p>2026年12月12日（土）開催終了</p>
