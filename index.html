@@ -4,16 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>貝塚デジタル共創ラボ｜AI・DX・デジタルマネーの基礎を学ぶ</title>
-<meta name="description" content="貝塚市で開催する、AI・DX・デジタルマネーの基礎を学ぶ参加費無料の講座です。高校生以上の方ならどなたでもご参加いただけます。貝塚市公民連携による地域活性化共創チャレンジ事業。">
+<meta name="description" content="貝塚デジタル共創ラボ 第三回「個人情報の守り方」を2027年1月9日（土）13:30から貝塚市福祉センターで開催します。再配達を装うSMSや情報漏えいへの対処を学べる無料講座です。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="貝塚デジタル共創ラボ｜AI・DX・デジタルマネーの基礎を学ぶ">
-<meta property="og:description" content="貝塚市で開催する、AI・DX・デジタルマネーの基礎を学ぶ参加費無料の講座です。高校生以上の方ならどなたでも。">
+<meta property="og:title" content="第三回「個人情報の守り方」｜貝塚デジタル共創ラボ">
+<meta property="og:description" content="1月9日（土）13:30〜15:00、貝塚市福祉センター 4階 多目的室で開催。再配達を装うSMSが届いたら？ スマホや職場でできる対策を、身近な事例と演習で学びます。参加無料。">
 <meta property="og:url" content="https://kyousou.taniguchi-shoten.co.jp/">
-<meta property="og:image" content="https://kyousou.taniguchi-shoten.co.jp/og.png">
+<meta property="og:image" content="https://kyousou.taniguchi-shoten.co.jp/og-session-3.png">
+<meta property="og:image:alt" content="貝塚デジタル共創ラボ 第三回「個人情報の守り方」2027年1月9日（土）13:30〜15:00 貝塚市福祉センター 4階 多目的室。参加無料。">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://kyousou.taniguchi-shoten.co.jp/og.png">
+<meta name="twitter:image" content="https://kyousou.taniguchi-shoten.co.jp/og-session-3.png">
 <link rel="canonical" href="https://kyousou.taniguchi-shoten.co.jp/">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -81,39 +82,34 @@
     text-align:center;
     overflow:hidden;
   }
-  .hero .logo-big{width:186px;max-width:52vw;height:auto;margin:0 auto 22px;display:block;}
-  .free-badge{
-    display:inline-block;
-    background:var(--red);color:#fff;
-    font-weight:700;font-size:14px;
-    padding:5px 18px;border-radius:999px;
-    letter-spacing:.06em;
-    margin-bottom:16px;
+  .hero-kicker{margin:0 0 12px;color:var(--blue);font-weight:700;font-size:17px;}
+  .hero-kicker span{
+    display:inline-block;margin-left:12px;padding:3px 14px;
+    font-size:14px;background:var(--red);color:white;border-radius:999px;
   }
   h1{
-    font-size:clamp(27px,6.4vw,44px);
-    font-weight:900;
-    line-height:1.32;
-    margin:0 0 12px;
-    color:var(--blue-deep);
-    letter-spacing:.01em;
+    margin:0;color:var(--blue-deep);font-size:clamp(32px,8vw,52px);
+    font-weight:900;line-height:1.4;letter-spacing:.03em;
   }
-  .hero-sub{
-    font-size:clamp(14px,3.5vw,19px);
-    font-weight:700;
-    color:var(--blue);
-    margin:0 0 20px;
+  .hero-date{margin:20px 0 4px;font-size:clamp(19px,4vw,24px);font-weight:700;color:var(--blue-deep);}
+  .hero-date span,.hero-place span{display:inline-block;}
+  .hero-place{margin:0;font-size:17px;font-weight:500;}
+  .hero-lead{font-size:16px;max-width:36em;text-align:left;margin:24px auto;line-height:1.9;}
+  .hero a{display:inline-block;background:var(--blue);padding:12px 28px;border-radius:30px;color:white;text-decoration:none;font-weight:700;}
+  .hero a:hover{text-decoration:underline;background:var(--blue-deep);}
+  .recap{padding:19px 0;border-bottom:1px solid var(--line);font-size:14px;}
+  .recap .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;}
+  .recap h2{font-size:16px;margin:0;}
+  .recap p{margin:0;}
+  .recap a,.notice a{color:var(--blue);text-underline-offset:3px;}
+  @media(max-width:599px){
+    .hero{padding:30px 0 34px;}
+    .hero-lead{font-size:15px;margin:18px auto;}
+    .hero-date{margin:16px 0 6px;line-height:1.5;}
+    .hero-place{font-size:15px;}
+    .recap .wrap{display:block;}
+    .recap p{margin:6px 0;}
   }
-  .hero-lead{
-    font-size:15px;
-    color:var(--muted);
-    max-width:620px;
-    margin:0 auto;
-    text-align:left;
-  }
-  @media(min-width:640px){.hero-lead{text-align:center;}}
-  .hero-lead .row{display:block;}
-  .hero-lead .ph{display:inline-block;}
 
   /* ---- セクション ---- */
   section{padding:52px 0;}
@@ -128,17 +124,6 @@
     background:var(--red);flex-shrink:0;
   }
   .sec-note{font-size:14px;color:var(--muted);margin:0 0 24px;padding-left:15px;}
-
-  /* ---- 準備中バッジ ---- */
-  .tbd{
-    display:inline-block;
-    background:#fff;
-    border:1px dashed #b9c6d1;
-    color:var(--muted);
-    font-size:13px;font-weight:500;
-    padding:2px 12px;border-radius:999px;
-    white-space:nowrap;
-  }
 
   /* ---- 開催概要 ---- */
   .info{
@@ -167,9 +152,7 @@
   .info dl > dt:first-of-type,
   .info dl > dt:first-of-type + dd{border-top:none;}
   .info dd small{display:block;font-size:13px;color:var(--muted);margin-top:3px;}
-  .session-theme{margin:8px 0 0;font:inherit;}
   .session-materials{margin:12px 0 14px;}
-  .session-next{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);}
   .materials-link{
     display:inline-flex;align-items:center;gap:8px;max-width:100%;
     padding:10px 14px;border:1px solid #b8d8eb;border-radius:10px;
@@ -200,46 +183,17 @@
   .card h3{margin:0 0 8px;font-size:18px;font-weight:900;color:var(--blue-deep);}
   .card p{margin:0;font-size:14px;color:var(--muted);line-height:1.8;}
 
-  /* ---- 第1回テーマ ---- */
-  .theme-box{
-    background:var(--cream);
-    border-radius:var(--radius);
-    padding:30px 22px;
-    text-align:center;
-  }
-  .theme-box .label{
-    font-size:13px;font-weight:700;color:var(--blue-deep);
-    letter-spacing:.1em;margin-bottom:10px;
-  }
-  .theme-box .tbd{font-size:15px;padding:6px 22px;background:rgba(255,255,255,.75);}
-  .theme-title{
-    margin:0;
-    font-size:clamp(21px,4.6vw,28px);font-weight:900;
-    color:var(--blue-deep);line-height:1.45;
-  }
-  .theme-sub{margin:6px 0 0;font-size:15px;font-weight:700;color:var(--blue);}
-  .flow{
-    list-style:none;margin:26px 0 0;padding:0;
-    display:grid;gap:12px;grid-template-columns:1fr;
-    counter-reset:flow;text-align:left;
-  }
-  @media(min-width:700px){.flow{grid-template-columns:1fr 1fr;}}
-  .flow li{
-    background:#fff;border-radius:12px;
-    padding:16px 18px 14px;
-    counter-increment:flow;
-  }
-  .flow li::before{
-    content:counter(flow);
-    display:inline-flex;align-items:center;justify-content:center;
-    width:24px;height:24px;border-radius:50%;
-    background:var(--blue);color:#fff;
-    font-size:12px;font-weight:700;
-    margin-right:8px;vertical-align:1px;
-  }
-  .flow h3{display:inline;margin:0;font-size:16px;font-weight:900;color:var(--blue-deep);}
-  .flow p{margin:6px 0 0;font-size:14px;color:var(--muted);line-height:1.8;}
-  .theme-note{margin:18px 0 0;font-size:13px;color:var(--muted);}
+  .topics{margin:0 0 30px;padding-left:1.45em;line-height:1.7;}
+  .topics li{margin:8px 0;}
+  .topics li::marker{color:var(--blue);}
+  .topics-intro{margin:14px 0 8px;font-size:16px;font-weight:700;color:var(--blue-deep);}
+  .signup-note{display:block;margin-top:18px;color:var(--blue-deep);font-weight:700;}
+  .archive h3{margin:0 0 4px;color:var(--blue-deep);font-size:18px;}
+  .archive p{margin:0;font-size:14px;color:var(--muted);}
+  .archive .session-materials{margin-bottom:0;}
+  .archive article+article{border-top:1px solid var(--line);padding-top:24px;margin-top:24px;}
+  .archive article:first-of-type{margin-top:20px;}
+  .archive small{font-size:13px;margin-left:10px;color:var(--muted);white-space:nowrap;}
 
   /* ---- 講師 ---- */
   .lecturer{
@@ -271,31 +225,6 @@
   }
   .lecturer-link:hover{background:var(--sky-soft);}
 
-  /* ---- 申込 ---- */
-  .apply{
-    border:2px solid var(--line);
-    border-radius:var(--radius);
-    padding:30px 22px;
-    text-align:center;
-    background:#fff;
-  }
-  .btn-disabled{
-    display:inline-block;
-    background:#e6ecf1;color:#8fa0ad;
-    font-size:16px;font-weight:700;
-    padding:15px 44px;border-radius:999px;
-    cursor:not-allowed;user-select:none;
-  }
-  .btn-apply{
-    display:inline-block;
-    background:var(--red);color:#fff;text-decoration:none;
-    font-size:17px;font-weight:700;letter-spacing:.04em;
-    padding:16px 48px;border-radius:999px;
-    box-shadow:0 6px 16px rgba(228,50,43,.25);
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .btn-apply:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(228,50,43,.32);}
-  .apply p{margin:14px 0 0;font-size:14px;color:var(--muted);}
   .notice{
     margin-top:22px;
     font-size:13px;color:var(--muted);
@@ -341,115 +270,92 @@
   </div>
 </header>
 
+<main>
 <div class="hero">
   <div class="wrap">
-    <img class="logo-big" src="logo.png" alt="かいづか共創チャレンジ ロゴマーク">
-    <span class="free-badge">参加費　無料</span>
-    <h1>貝塚デジタル共創ラボ</h1>
-    <p class="hero-sub">～AI・DX・デジタルマネーの基礎を学ぶ～</p>
-    <p class="hero-lead">
-      <span class="row">「名前は聞くけれど、さわったことがない」。</span>
-      <span class="row"><span class="ph">AI、DX、デジタルマネー。</span><span class="ph">暮らしと仕事にかかわる3つのテーマを、</span></span>
-      <span class="row"><span class="ph">専門用語をできるだけ使わずに</span><span class="ph">お話しする講座です。</span></span>
-      <span class="row"><span class="ph">貝塚市内で、どなたでも</span><span class="ph">無料でご参加いただけます。</span></span>
-    </p>
+    <p class="hero-kicker">第三回<span>参加無料</span></p>
+    <h1>個人情報の守り方</h1>
+    <p class="hero-date"><time datetime="2027-01-09T13:30:00+09:00">2027年1月9日（土）</time> <span>13:30〜15:00</span></p>
+    <p class="hero-place">貝塚市福祉センター <span>4階 多目的室</span></p>
+    <p class="hero-lead">ネットで買い物をした翌日、スマホに「お荷物を持ち帰りました」と届いたら、どこで確かめますか？　再配達を装うSMSや企業の情報漏えいを例に、自分や家族の情報を守る方法を一緒に練習します。</p>
+    <a href="#apply">講座内容と参加方法を見る</a>
   </div>
 </div>
 
-<section>
+<section class="recap">
   <div class="wrap">
-    <h2>第一回は終了しました</h2>
-    <p class="sec-note">11月7日の第一回にご参加いただき、ありがとうございました。<br>次回は12月12日（土）、ステーブルコインをテーマに開催予定です。</p>
+    <h2>第二回は終了しました</h2>
+    <p>12月12日の講座にご参加いただき、ありがとうございました。</p>
+    <a href="#materials">過去の講座資料を見る</a>
   </div>
 </section>
 
 <section id="apply">
   <div class="wrap">
-    <h2>第二回のお申し込み</h2>
-    <p class="sec-note">第二回（12月12日）のお申し込みを受け付けています。</p>
-    <div class="apply">
-      <p><strong>第二回：12月12日（土）13:30〜15:00 開催予定</strong><br>ステーブルコインで、これからの決済はどう変わる？</p>
-      <a class="btn-apply" href="https://docs.google.com/forms/d/e/1FAIpQLSe9b9qOfPxYk3T1XRpfQyDqSkFP5IkOl4HCEHNaTtNaoz-6ww/viewform" target="_blank" rel="noopener" aria-label="第二回の参加申込フォームを開く（新しいタブで開きます）">第二回の参加申込フォームを開く</a>
-      <p>お名前やご連絡先はうかがいません。当日はそのまま会場へお越しください。</p>
-      <div class="notice">
-        <ul>
-          <li>参加費は無料です。</li>
-          <li>お申し込みがなくても、空きがあれば当日参加いただけます。</li>
-          <li>中止や変更は、このページでお知らせします。当日の朝にご確認ください。</li>
-          <li>18歳未満の方は、保護者の同意のうえお申し込みください。</li>
-          <li>当日は記録のため、会場の写真を撮影する場合があります。</li>
-          <li>お問い合わせ先：<a href="mailto:contact@taniguchi-shoten.co.jp">contact@taniguchi-shoten.co.jp</a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2>開催概要</h2>
-    <p class="sec-note">第二回は12月12日（土）、第三回は令和9年1月9日（土）に開催します。</p>
+    <h2>第三回の講座内容</h2>
+    <p class="topics-intro">スマホの使い方から、職場でトラブルが起きたときの対応まで</p>
+    <ul class="topics">
+      <li>偽のサイトにパスワードを入力したとき、まず何をすればいい？</li>
+      <li>顔を隠した写真でも、背景や投稿文から分かることは？</li>
+      <li>ランサムウェア攻撃で会社の予約台帳が開かなくなったら、誰にどう知らせる？</li>
+    </ul>
+    <h2>参加方法・会場</h2>
     <div class="info">
       <dl>
-        <dt>講座名</dt>
-        <dd>貝塚デジタル共創ラボ<br><small>～AI・DX・デジタルマネーの基礎を学ぶ～</small></dd>
-
-        <dt>開催日時・テーマ</dt>
-        <dd>第一回【開催終了】　令和8年11月7日（土）13:30〜15:00
-          <p class="session-theme">AIで、仕事はどこまで楽になる？</p>
-          <small>基本の使い方から、仕組み化と費用の考え方まで</small>
-          <div class="session-materials">
-            <a class="materials-link" href="/materials/session-1-ai-20261024.pdf" target="_blank" rel="noopener" aria-label="第一回の講座資料を見る（PDF・41ページ、新しいタブで開きます）">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-              <span>第一回の講座資料を見る（PDF）</span>
-            </a>
-            <small>全41ページ／開催後も講座資料をご覧いただけます。</small>
-          </div>
-          <div class="session-next">
-            第二回　令和8年12月12日（土）13:30〜15:00
-            <p class="session-theme">ステーブルコインで、これからの決済はどう変わる？</p>
-            <small>〜新しいお金の仕組みと、お店・仕事での使いどころ〜</small>
-            <small>JPYC・JPYSC・USDCの違いも紹介します。</small>
-            <div class="session-materials">
-              <a class="materials-link" href="/materials/session-2-stablecoin-20261211.pdf" target="_blank" rel="noopener" aria-label="第二回の講座資料を見る（PDF・33ページ、新しいタブで開きます）">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-                <span>第二回の講座資料を見る（PDF）</span>
-              </a>
-              <small>事前公開版・全33ページ／内容は当日までに更新する場合があります。</small>
-            </div>
-          </div>
-          <div class="session-next">
-            第三回　令和9年1月9日（土）13:00〜16:00
-            <p class="session-theme">個人情報の守り方</p>
-          </div>
-          <small>第四回は2月中旬を予定しています。</small>
-        </dd>
-
+        <dt>日時</dt>
+        <dd>2027年1月9日（土）13:30〜15:00<small>講座は約1時間です。講座のあとに質疑応答とアンケートの時間があります。</small></dd>
         <dt>会場</dt>
-        <dd>第二回・第三回　貝塚市福祉センター 4階 多目的室<small>大阪府貝塚市畠中1丁目17番1号（貝塚市役所）</small></dd>
-
-        <dt>参加費</dt>
-        <dd><span class="price">無料</span></dd>
-
-        <dt>定員</dt>
-        <dd>20名程度</dd>
-
+        <dd>貝塚市福祉センター 4階 多目的室<small>大阪府貝塚市畠中1丁目17番1号（貝塚市役所）</small></dd>
+        <dt>参加費・定員</dt>
+        <dd><span class="price">無料</span>　20名程度</dd>
         <dt>対象</dt>
-        <dd>
-          市民の方、地域の事業者の方、市民活動団体の方など、<br>高校生以上の方ならどなたでも
-          <small>市外の方もご参加いただけます。18歳未満の方は、保護者の同意のうえお申し込みください。</small>
-        </dd>
-
+        <dd>高校生以上の方なら、市外の方も初めての方もご参加いただけます。<small>18歳未満の方は、保護者の同意を得てご参加ください。</small></dd>
         <dt>持ち物</dt>
-        <dd>
-          特になし（手ぶらでOK）
-        </dd>
+        <dd>特にありません。スマホをお持ちでなくても参加できます。</dd>
+        <dt>お申し込み</dt>
+        <dd><strong>第三回の申込方法は、後日このページでお知らせします。</strong><small>当日、席に余裕があれば事前のお申し込みなしでもご参加いただけます。</small></dd>
       </dl>
     </div>
+    <div class="notice">
+      <ul>
+        <li>中止や変更は、このページでお知らせします。当日の朝にご確認ください。</li>
+        <li>当日は記録のため、会場の写真を撮影する場合があります。</li>
+        <li>お問い合わせは <a href="mailto:contact@taniguchi-shoten.co.jp">contact@taniguchi-shoten.co.jp</a> までお願いします。</li>
+      </ul>
+    </div>
+    <p class="signup-note">第四回は2月中旬を予定しています。</p>
   </div>
 </section>
 
-<section class="alt">
+<section class="alt archive" id="materials">
+  <div class="wrap">
+    <h2>過去の講座資料</h2>
+    <article>
+      <h3>第二回　ステーブルコインとこれからの決済</h3>
+      <p>2026年12月12日（土）開催終了</p>
+      <div class="session-materials">
+        <a class="materials-link" href="/materials/session-2-stablecoin-20261211.pdf" target="_blank" rel="noopener" aria-label="第二回の講座資料を見る（PDF・33ページ、新しいタブで開きます）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+          <span>第二回の講座資料を見る（PDF）</span>
+        </a>
+        <small>全33ページ</small>
+      </div>
+    </article>
+    <article>
+      <h3>第一回　AIで、仕事はどこまで楽になる？</h3>
+      <p>2026年11月7日（土）開催終了</p>
+      <div class="session-materials">
+        <a class="materials-link" href="/materials/session-1-ai-20261024.pdf" target="_blank" rel="noopener" aria-label="第一回の講座資料を見る（PDF・41ページ、新しいタブで開きます）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+          <span>第一回の講座資料を見る（PDF）</span>
+        </a>
+        <small>全41ページ</small>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
   <div class="wrap">
     <h2>学ぶ3つのテーマ</h2>
     <p class="sec-note">回を重ねながら、3つのテーマをひととおり扱っていく予定です。</p>
@@ -496,6 +402,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="wrap">
